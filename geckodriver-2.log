@@ -1,0 +1,102 @@
+1755643440458	geckodriver	INFO	Listening on 127.0.0.1:54020
+1755643443589	mozrunner::runner	INFO	Running command: "C:\\Users\\nicol\\.cache\\selenium\\firefox\\win64\\142.0\\firefox.exe" "--marionette" "--remote-debugging- ... 1" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nicol\\AppData\\Local\\Temp\\rust_mozprofileFeBEuP"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1755643444205	Marionette	INFO	Marionette enabled
+1755643444367	Marionette	INFO	Listening on port 54074
+WebDriver BiDi listening on ws://127.0.0.1:54021
+Read port: 54074
+1755643444546	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 950: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 950 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript error: https://cdn.ad.plus/player/adplus.js, line 431: TypeError: c(...).setup is not a function
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval, line 3146: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/_aIj3k-xZ30Z4TsAP8KCzXAHV6Nw7DhaD7ZIPYfk51c.js line 2 > eval line 3146 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://jsc.mgid.com/site/884765.js, line 178: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://jsc.mgid.com/site/884765.js, line 178: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js, line 19: Script terminated by timeout at:
+I0@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:474797
+L0@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:475265
+SB</m<@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:530902
+g@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:218679
+_.hG/<@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:218734
+h@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:530804
+SB</<@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:531195
+h@https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508140101/pubads_impl.js:19:142748
+
+JavaScript warning: https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js, line 80: Script terminated by timeout at:
+pc@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:55
+tc@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:383
+kd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:90:939
+P/</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:102:327
+kd/this.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:90:991
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+M/</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:96:1199
+kd/this.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:90:991
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+Zd/</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:96:1547
+kd/this.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:90:991
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+Jh/c/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:142:321
+Xa@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:49:339
+Ua.prototype.flush@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:49:127
+Wa@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:48:483
+Jh/c/</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:142:293
+uc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:81:218
+n.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+ug/</</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:121:515
+Ta.prototype.Tb/<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:48:315
+ug/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:121:524
+uc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:81:218
+n.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+ug/</</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:121:515
+Ta.prototype.Tb/<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:48:315
+ug/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:121:524
+uc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:81:218
+n.Fd@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:80:523
+h@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:93:477
+
+JavaScript warning: https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=demoqa.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22demoqa.com%22,%22topUrl%22:%22demoqa.com%22,%22version%22:162,%22origin%22:%22publishertagids%22,%22requestId%22:%220.5751857868423124%22}, line 13: Script terminated by timeout at:
+o.prototype.flushEventQueue@https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=demoqa.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22demoqa.com%22,%22topUrl%22:%22demoqa.com%22,%22version%22:162,%22origin%22:%22publishertagids%22,%22requestId%22:%220.5751857868423124%22}:13:3137
+o/<@https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=demoqa.com#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22demoqa.com%22,%22topUrl%22:%22demoqa.com%22,%22version%22:162,%22origin%22:%22publishertagids%22,%22requestId%22:%220.5751857868423124%22}:13:3642
+
+1755643486990	Marionette	INFO	Stopped listening on port 54074
+Dynamically enable window occlusion 1
+console.error: "Failed to fetch https://ads.mozilla.org/v1/delete_user:" "NetworkError when attempting to fetch resource."
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://services-settings/RemoteSettingsClient.sys.mjs, line 102: Error: Unknown callback

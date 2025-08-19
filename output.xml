@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-08-19T19:56:56.727488" rpa="false" schemaversion="5">
+<suite id="s1" name="Form" source="C:\Users\nicol\OneDrive\Área de Trabalho\AtivQA\form.robot">
+<test id="s1-t1" name="Cenario 1: Preencher formulario" line="64">
+<kw name="Abrir navegador e acessar site">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:56:57.342632" level="INFO">Opening browser 'chrome' to base url 'https://demoqa.com/automation-practice-form?noads=true'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-19T19:56:57.341847" elapsed="8.470881"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-19T19:57:05.814346" elapsed="0.314252"/>
+</kw>
+<status status="PASS" start="2025-08-19T19:56:57.339537" elapsed="8.789470"/>
+</kw>
+<kw name="Preencher campos">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:06.132104" level="INFO">Typing text 'Nicolas' into text field 'id:firstName'.</msg>
+<arg>${input_fname}</arg>
+<arg>Nicolas</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:06.130984" elapsed="0.751439"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:06.883472" level="INFO">Typing text 'Souza' into text field 'id:lastName'.</msg>
+<arg>${input_sname}</arg>
+<arg>Souza</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:06.882863" elapsed="0.408301"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:07.292061" level="INFO">Typing text 'nicolas@email.com' into text field 'id:userEmail'.</msg>
+<arg>${input_email}</arg>
+<arg>nicolas@email.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:07.291547" elapsed="1.292847"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:08.586240" level="INFO">Typing text '21999999999' into text field 'id:userNumber'.</msg>
+<arg>${input_phone}</arg>
+<arg>21999999999</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:08.585472" elapsed="0.423790"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:09.010846" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-08-19T19:57:09.009696" elapsed="0.013257"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:09.023989" level="INFO">Clicking element 'xpath=//label[text()='Male']'.</msg>
+<arg>xpath=//label[text()='Male']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:09.023378" elapsed="0.198159"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:09.222317" level="INFO">Clicking element 'id:dateOfBirthInput'.</msg>
+<arg>${input_birth}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:09.221810" elapsed="0.320340"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:09.543140" level="INFO">Selecting options from selection list 'class=react-datepicker__month-select' by label June.</msg>
+<arg>class=react-datepicker__month-select</arg>
+<arg>June</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-08-19T19:57:09.542595" elapsed="0.276199"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:09.819896" level="INFO">Selecting options from selection list 'class=react-datepicker__year-select' by label 2006.</msg>
+<arg>class=react-datepicker__year-select</arg>
+<arg>2006</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-08-19T19:57:09.819341" elapsed="0.214618"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:10.035000" level="INFO">Clicking element 'xpath=//div[@class='react-datepicker__day react-datepicker__day--016']'.</msg>
+<arg>xpath=//div[@class='react-datepicker__day react-datepicker__day--016']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:10.034480" elapsed="0.149375"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:10.184609" level="INFO">Typing text 'Biology' into text field 'id:subjectsInput'.</msg>
+<arg>id:subjectsInput</arg>
+<arg>Biology</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:10.184229" elapsed="0.199173"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:10.384973" level="INFO">Sending key(s) ('ENTER',) to id:subjectsInput element.</msg>
+<msg time="2025-08-19T19:57:10.767519" level="INFO">Pressing special key ENTER to element.</msg>
+<msg time="2025-08-19T19:57:10.767701" level="INFO">Releasing special key ENTER.</msg>
+<arg>id:subjectsInput</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2025-08-19T19:57:10.383933" elapsed="0.428222"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:10.813599" level="INFO">Clicking element 'xpath=//label[text()='Sports']'.</msg>
+<arg>xpath=//label[text()='Sports']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:10.812908" elapsed="0.114696"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:10.928233" level="INFO">Clicking element 'xpath=//label[text()='Reading']'.</msg>
+<arg>xpath=//label[text()='Reading']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:10.927864" elapsed="0.119310"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:11.048225" level="INFO">Typing text 'Rua Exemplo, 123 - Petrópolis' into text field 'id:currentAddress'.</msg>
+<arg>${textarea_address}</arg>
+<arg>Rua Exemplo, 123 - Petrópolis</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.047542" elapsed="0.210135"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:11.258524" level="INFO">Clicking element 'id:state'.</msg>
+<arg>id:state</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.258080" elapsed="0.123788"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:11.382851" level="INFO">Clicking element 'xpath=//div[text()='NCR']'.</msg>
+<arg>xpath=//div[text()='NCR']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.382287" elapsed="0.141059"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:11.524335" level="INFO">Clicking element 'id:city'.</msg>
+<arg>id:city</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.523912" elapsed="0.128031"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:11.652731" level="INFO">Clicking element 'xpath=//div[text()='Delhi']'.</msg>
+<arg>xpath=//div[text()='Delhi']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.652301" elapsed="0.129202"/>
+</kw>
+<status status="PASS" start="2025-08-19T19:57:06.130136" elapsed="5.651565"/>
+</kw>
+<kw name="Clicar em submit">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${button_submit}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-08-19T19:57:11.783059" elapsed="0.297200"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-19T19:57:12.080986" level="INFO">Clicking button 'id:submit'.</msg>
+<arg>${button_submit}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-19T19:57:12.080514" elapsed="0.215152"/>
+</kw>
+<status status="PASS" start="2025-08-19T19:57:11.782367" elapsed="0.513697"/>
+</kw>
+<kw name="Fechar navegador">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-19T19:57:12.298003" elapsed="2.995756"/>
+</kw>
+<status status="PASS" start="2025-08-19T19:57:12.297087" elapsed="2.997131"/>
+</kw>
+<status status="PASS" start="2025-08-19T19:56:57.338202" elapsed="17.956667"/>
+</test>
+<status status="PASS" start="2025-08-19T19:56:56.730100" elapsed="18.567516"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Form" id="s1" pass="1" fail="0" skip="0">Form</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
